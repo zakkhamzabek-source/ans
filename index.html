@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Order summary card</title>
+
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-image: url(images/pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+      }
+      .container {
+        border-radius: 10px;
+        width: 350px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background-color: white;
+        box-shadow: 10px 5px 80px 5px hsl(0, 0%, 7%);
+      }
+      .hero-img {
+        width: 350px;
+        border-radius: 10px 10px 0 0;
+      }
+      .information {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        background-color: hsl(225, 16%, 90%);
+        height: 70px;
+        width: 80%;
+        border-radius: 10px;
+        transition: 0.5;
+      }
+      .icon {
+        width: 40px;
+        height: 40px;
+      }
+      .p-inf {
+        margin: 0;
+        padding: 0;
+      }
+      button {
+        margin-top: 20px;
+      }
+      .button-first {
+        color: white;
+        width: 80%;
+        padding: 15px;
+        border-radius: 10px;
+        background-color: hsl(245, 75%, 52%);
+        border: none;
+      }
+      .button-second {
+        border: none;
+        background: none;
+        color: gray;
+        margin-bottom: 20px;
+      }
+      .link {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        class="hero-img"
+        src="images/illustration-hero.svg"
+        alt="hero photo"
+      />
+      <h2>Order Summary</h2>
+      <p>
+        You can now listen to millions of songs, <br />
+        audiobooks, and podcasts on any device <br />
+        anywhere you like!
+      </p>
+      <div class="information">
+        <img class="icon" src="images/icon-music.svg" alt="icon" />
+        <div class="texts">
+          <p class="p-inf"><strong>Annual Plan</strong></p>
+          <p class="p-inf" style="color: rgb(158, 157, 157)">$59.99/year</p>
+        </div>
+        <div class="link">
+          <a href="#">Change</a>
+        </div>
+      </div>
+
+      <button class="button-first">Proceed to Payment</button>
+      <button class="button-second">Cancel Order</button>
+    </div>
+  </body>
+</html>
